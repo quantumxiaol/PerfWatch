@@ -1,0 +1,27 @@
+[project]
+name = "PerfWatch"
+version = "0.1.0"
+description = "Watch and Sand Performance Information of linux server"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "colorama>=0.4.6",
+    "nvidia-ml-py3",
+    "psutil>=5.9.0",
+    "ping3==4.0.8",
+    "python-dotenv~=1.0.0",
+    "requests==2.32.4",
+    "scapy==2.6.1",
+    "apscheduler>=3.11.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"] 
+
+[tool.setuptools.package-dir]
+"" = "src" 
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
